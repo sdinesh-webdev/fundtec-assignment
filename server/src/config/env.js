@@ -31,6 +31,6 @@ export const env = {
   },
   auth: {
     username: process.env.AUTH_USERNAME || 'admin',
-    password: process.env.AUTH_PASSWORD || 'fundtec2025',
+    password: process.env.AUTH_PASSWORD || '1234',
   },
 };
