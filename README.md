@@ -6,9 +6,11 @@ A full-stack real-time inventory costing and ledger system built with **Node.js 
 
 ## Live Links & Demo Credentials
 
-- **Frontend (Vercel):** `<YOUR_VERCEL_URL>`
-- **Backend API (Render):** `<YOUR_RENDER_URL>`
-- **Health Check:** `<YOUR_RENDER_URL>/health`
+- **Frontend (Vercel):** https://fundtec.vercel.app/
+- **Backend API (Render):** https://fundtec-assignment-axx8.onrender.com/
+- **Health Check:** https://fundtec-assignment-axx8.onrender.com/health
+- **Database:** Supabase PostgreSQL
+- **Messaging:** Redpanda Cloud (Kafka) — topic `inventory-events`
 - **Dashboard Login (Basic Auth):**
   - **User ID:** `admin`
   - **Password:** `1234` *(configurable via `AUTH_USERNAME` / `AUTH_PASSWORD`)*
@@ -136,8 +138,8 @@ pnpm dev        # Opens http://localhost:5173
    - `KAFKA_TOPIC` = `inventory-events`
    - `AUTH_USERNAME` = `admin`
    - `AUTH_PASSWORD` = `1234`
-   - `FRONTEND_URL` = `http://localhost:5173,https://your-app.vercel.app` (update once Vercel deploys)
-5. Deploy and verify `https://<your-render-url>/health` returns `"ok": true`.
+   - `FRONTEND_URL` = `http://localhost:5173,https://fundtec.vercel.app`
+5. Deploy and verify https://fundtec-assignment-axx8.onrender.com/health returns `"ok": true`.
 
 ### Frontend on Vercel
 1. In **Vercel**, click **Add New Project** and import the same GitHub repo.
@@ -145,5 +147,5 @@ pnpm dev        # Opens http://localhost:5173
    - **Root Directory:** `client/fundtec`
    - **Framework Preset:** `Vite`
 3. Add **Environment Variable**:
-   - `VITE_API_URL` = `https://<your-render-url>` (no trailing slash)
+   - `VITE_API_URL` = `https://fundtec-assignment-axx8.onrender.com` (no trailing slash)
 4. Deploy, then copy your Vercel URL back into Render's `FRONTEND_URL` variable!
